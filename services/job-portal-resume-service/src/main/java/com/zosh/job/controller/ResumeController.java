@@ -26,6 +26,7 @@ public class ResumeController {
         return ResponseEntity.ok(resumeService.createResume(candidateId, request));
     }
 
+
     @GetMapping("/{resumeId}")
     public ResponseEntity<ResumeResponse> getResumeById(@PathVariable Long resumeId,
                                                         @RequestHeader("X-User-Id") Long candidateId) throws Exception {
